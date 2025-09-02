@@ -1,0 +1,12 @@
+{
+  "name": "book-manager-node",
+  "version": "1.0.0",
+  "description": "Unit testing praktikum",
+  "main": "bookManager.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
